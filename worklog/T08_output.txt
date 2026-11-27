@@ -1,2 +1,19 @@
 AutoGluon infers your prediction problem is: 'binary' (because only two unique label-values observed).
 	If 'binary' is not the correct problem_type, please manually specify the problem_type parameter during Predictor init (You may specify problem_type as one of: ['binary', 'multiclass', 'regression', 'quantile'])
+                      model  score_val     fit_time
+0       WeightedEnsemble_L3   0.708114  2171.960711
+1       WeightedEnsemble_L2   0.707783  1525.409620
+2           CatBoost_BAG_L2   0.707199  1785.152235
+3         LightGBMXT_BAG_L2   0.706933  1567.391922
+4            XGBoost_BAG_L2   0.706199  1583.769783
+5           LightGBM_BAG_L2   0.706089  1569.617936
+6           CatBoost_BAG_L1   0.705281  1139.014361
+7      LightGBMLarge_BAG_L2   0.705266  1582.339463
+8    NeuralNetFastAI_BAG_L2   0.704995  1792.302035
+9           LightGBM_BAG_L1   0.703745    30.978415
+10    ExtraTreesEntr_BAG_L2   0.702544  1561.341326
+11    ExtraTreesGini_BAG_L2   0.701682  1560.917453
+12        LightGBMXT_BAG_L1   0.701671    39.568455
+13  RandomForestEntr_BAG_L2   0.701086  1589.888904
+14           XGBoost_BAG_L1   0.699306    48.772931
+AutoGluon best OOF AUC: 0.7081 | best model: WeightedEnsemble_L3

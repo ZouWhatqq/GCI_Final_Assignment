@@ -1,0 +1,4 @@
+p_lgb_fe  AUC 0.7064  top10% churn 0.813  best net $434,132 at top 15%
+p_ag      AUC 0.7081  top10% churn 0.816  best net $412,517 at top 15%
+rank-corr LGB vs AG: 0.962
+blend AUC: 0.709
