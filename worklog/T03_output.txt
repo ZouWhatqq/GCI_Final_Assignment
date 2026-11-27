@@ -1,0 +1,38 @@
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+baseline always-stay: AUC 0.5000, acc 0.5044
+LogReg raw                   AUC 0.6334 (fold std 0.0018)  acc@0.5 0.5980  top10% churn 0.678  bottom10% 0.293  lift@10% 1.37
+LogReg +FE                   AUC 0.6572 (fold std 0.0033)  acc@0.5 0.6129  top10% churn 0.717  bottom10% 0.250  lift@10% 1.45
+LightGBM raw                 AUC 0.6989 (fold std 0.0025)  acc@0.5 0.6417  top10% churn 0.792  bottom10% 0.183  lift@10% 1.60
+LightGBM +FE                 AUC 0.7064 (fold std 0.0025)  acc@0.5 0.6473  top10% churn 0.813  bottom10% 0.178  lift@10% 1.64
+best iters raw/fe: 529 432
+
+Top 20 gain (LightGBM +FE):
+ eqpdays          0.0766
+area             0.0629
+months           0.0600
+mou_trend3       0.0550
+mou_vs_life      0.0400
+mrc_share        0.0305
+rev_trend3       0.0305
+crclscod         0.0300
+change_rev       0.0256
+change_mou       0.0251
+totmrc_Mean      0.0236
+eqp_age_ratio    0.0208
+hnd_price        0.0202
+drop_rate        0.0175
+complete_rate    0.0173
+mou_trend6       0.0172
+lor              0.0163
+avgqty           0.0154
+rev_per_min      0.0134
+overage_share    0.0114

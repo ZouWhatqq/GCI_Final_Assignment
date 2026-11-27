@@ -1,0 +1,49 @@
+E:\GCI\final_assignment\experiments\T01_drill.py:19: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  print("churn by months bucket:", df.groupby(pd.cut(df.months, [5, 9, 11, 12, 13, 18, 24, 36, 61])).churn.agg(["size","mean"]).round(3).to_string())
+churn by Customer_ID decile: [0.492, 0.517, 0.491, 0.503, 0.525, 0.551, 0.537, 0.508, 0.456, 0.376]
+
+avg6* missing vs months:          min   50%   max
+avg6mou                 
+False    7.0  17.0  61.0
+True     6.0   7.0  60.0
+
+rev_Mean missing rows: 357 | same rows as mou_Mean missing: True | churn: 0.686
+       months   totrev  avgrev  avg3rev  eqpdays
+count   357.0    357.0   357.0    357.0    357.0
+mean     29.1    965.2    62.7     62.7    615.8
+std      10.2   1002.1    50.6     66.7    370.3
+min       8.0      3.6     1.1      1.0      3.0
+25%      25.0    472.8    34.0     31.0    323.0
+50%      29.0    746.0    52.5     50.0    626.0
+75%      31.0   1176.8    73.5     74.0    816.0
+max      60.0  13830.7   643.3    849.0   1810.0
+
+demographic block missing together: True churn: 0.479
+
+eqpdays<0: 133 churn 0.353 months [7.0, 20.0]
+eqpdays > months*31 (phone older than account): 5145 churn 0.478
+
+rev negatives:         rev_Mean  totmrc_Mean    mou_Mean  months
+7033   21.942500    -2.215000  328.750000      33
+22621  49.300000    -0.240000   77.000000      23
+36073  19.933333    -1.613333  279.000000      17
+39871  45.810000    -0.282500  814.750000      20
+41420   4.525000    -0.270000  136.750000      22
+47039  94.770000    -6.050000  908.000000      16
+47872  42.220000    -5.725000  121.750000      16
+52580  -2.520000     0.483333  211.333333      18
+
+actvsubs > uniqsubs: 0 | uniqsubs>10: 13
+change_mou consistency: corr(change_mou, avg3mou-avg6mou)= 0.902
+
+months distribution: {6: 1295, 7: 4979, 8: 3728, 9: 4066, 10: 4313, 11: 8029, 12: 6033, 13: 5651, 14: 4552, 15: 3835, 16: 3600, 17: 3505, 18: 3020, 19: 3895, 20: 2789}
+churn by months bucket:            size   mean
+months                
+(5, 9]    14068  0.318
+(9, 11]   12342  0.564
+(11, 12]   6033  0.619
+(12, 13]   5651  0.554
+(13, 18]  18512  0.519
+(18, 24]  18705  0.506
+(24, 36]  19024  0.500
+(36, 61]   5665  0.473

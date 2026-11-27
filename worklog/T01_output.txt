@@ -1,0 +1,281 @@
+client (100000, 50) record (100000, 51) merged (100000, 100)
+ID unique client/record: True True | IDs match: True | ID range 1000001 1100000
+duplicate rows (excl ID): 0
+churn rate: 0.4956
+AUC(Customer_ID -> churn): 0.4753
+
+77 numeric, 21 object
+
+missing > 0:
+ numbcars            0.494
+dwllsize            0.383
+HHstatin            0.379
+ownrent             0.337
+dwlltype            0.319
+lor                 0.302
+income              0.254
+adults              0.230
+infobase            0.221
+hnd_webcap          0.102
+prizm_social_one    0.074
+avg6mou             0.028
+avg6qty             0.028
+avg6rev             0.028
+truck               0.017
+rv                  0.017
+kid11_15            0.017
+kid16_17            0.017
+marital             0.017
+forgntvl            0.017
+creditcd            0.017
+kid0_2              0.017
+kid3_5              0.017
+kid6_10             0.017
+ethnic              0.017
+change_mou          0.009
+change_rev          0.009
+hnd_price           0.008
+da_Mean             0.004
+totmrc_Mean         0.004
+ovrmou_Mean         0.004
+ovrrev_Mean         0.004
+datovr_Mean         0.004
+vceovr_Mean         0.004
+rev_Mean            0.004
+mou_Mean            0.004
+roam_Mean           0.004
+area                0.000
+refurb_new          0.000
+eqpdays             0.000
+phones              0.000
+dualband            0.000
+models              0.000
+
+numeric summary
+                     min      1%      50%       99%        max  n_neg  n_zero
+rev_Mean           -6.17   10.00    48.20    227.89    3843.26      5      12
+mou_Mean            0.00    0.00   355.50   2422.40   12206.75      0    1615
+totmrc_Mean       -26.92    7.74    44.99    118.03     409.99     23     329
+da_Mean             0.00    0.00     0.25      9.65     159.39      0   48411
+ovrmou_Mean         0.00    0.00     2.75    430.75    4320.75      0   42603
+ovrrev_Mean         0.00    0.00     1.00    139.27    1102.40      0   42552
+vceovr_Mean         0.00    0.00     0.68    137.77     896.09      0   47135
+datovr_Mean         0.00    0.00     0.00      5.26     423.54      0   85970
+roam_Mean           0.00    0.00     0.00     22.41    3685.20      0   68650
+change_mou      -3875.00 -835.98    -6.25    751.46   31219.25  53651    1756
+change_rev      -1107.74 -104.57    -0.32    121.88    9963.66  56150   10771
+drop_vce_Mean       0.00    0.00     3.00     41.34     232.67      0   15641
+drop_dat_Mean       0.00    0.00     0.00      0.67     207.33      0   97400
+blck_vce_Mean       0.00    0.00     1.00     46.67     385.33      0   27916
+blck_dat_Mean       0.00    0.00     0.00      0.33     413.33      0   98772
+unan_vce_Mean       0.00    0.00    16.00    177.33     848.67      0   10177
+unan_dat_Mean       0.00    0.00     0.00      0.67      81.67      0   96880
+plcd_vce_Mean       0.00    0.00   100.33    740.00    2289.00      0    8169
+plcd_dat_Mean       0.00    0.00     0.00     17.33     733.67      0   85020
+recv_vce_Mean       0.00    0.00    26.67    385.00    3369.33      0   11676
+recv_sms_Mean       0.00    0.00     0.00      0.00     517.33      0   99128
+comp_vce_Mean       0.00    0.00    75.67    556.00    1894.33      0    8413
+comp_dat_Mean       0.00    0.00     0.00     15.67     559.33      0   86607
+custcare_Mean       0.00    0.00     0.00     20.33     675.33      0   55692
+ccrndmou_Mean       0.00    0.00     0.00     55.33     861.33      0   55692
+cc_mou_Mean         0.00    0.00     0.00     46.45     602.95      0   55692
+inonemin_Mean       0.00    0.00    12.33    239.33    3086.67      0   13025
+threeway_Mean       0.00    0.00     0.00      4.00      66.00      0   73439
+mou_cvce_Mean       0.00    0.00   146.20   1218.23    4514.45      0    8414
+mou_cdat_Mean       0.00    0.00     0.00     38.19    3032.05      0   86607
+mou_rvce_Mean       0.00    0.00    50.20    756.01    3287.25      0   12683
+owylis_vce_Mean     0.00    0.00    13.00    161.34     644.33      0   13002
+mouowylisv_Mean     0.00    0.00    11.98    230.00    1802.71      0   13003
+iwylis_vce_Mean     0.00    0.00     2.00     75.67     519.33      0   30461
+mouiwylisv_Mean     0.00    0.00     3.21    191.50    1703.54      0   30461
+peak_vce_Mean       0.00    0.00    60.33    490.33    2090.67      0    8673
+peak_dat_Mean       0.00    0.00     0.00      7.00     281.00      0   91058
+mou_peav_Mean       0.00    0.00   115.37    980.67    4015.35      0    8674
+mou_pead_Mean       0.00    0.00     0.00     15.45    1036.05      0   91060
+opk_vce_Mean        0.00    0.00    34.33    426.67    1643.33      0    9323
+opk_dat_Mean        0.00    0.00     0.00      8.00     309.67      0   90394
+mou_opkv_Mean       0.00    0.00    75.84   1120.01    4337.89      0    9316
+mou_opkd_Mean       0.00    0.00     0.00     20.99    2922.04      0   90382
+drop_blk_Mean       0.00    0.00     5.33     70.67     489.67      0   11865
+attempt_Mean        0.00    0.00   101.00    745.67    2289.00      0    8160
+complete_Mean       0.00    0.00    76.00    561.33    1894.33      0    8398
+callfwdv_Mean       0.00    0.00     0.00      0.00      81.33      0   99567
+callwait_Mean       0.00    0.00     0.33     22.33     212.67      0   49691
+months              6.00    6.00    16.00     49.00      61.00      0       0
+uniqsubs            1.00    1.00     1.00      5.00     196.00      0       0
+actvsubs            0.00    1.00     1.00      4.00      53.00      0      81
+totcalls            0.00   66.00  1822.00  17676.03   98874.00      0      23
+totmou              0.00  154.00  5191.50  40411.50  233419.10      0      23
+totrev              3.65  142.42   804.53   4428.19   27321.50      0       0
+adjrev              2.40  100.64   737.76   4290.87   27071.30      0       0
+adjmou              0.00  142.00  5102.50  40063.07  232855.10      0      36
+adjqty              0.00   62.00  1789.00  17519.17   98705.00      0      36
+avgrev              0.48   10.61    49.89    190.63     924.27      0       0
+avgmou              0.00    9.36   360.19   2033.80    7040.13      0      36
+avgqty              0.00    4.21   127.50    796.80    3017.11      0      36
+avg3mou             0.00    0.00   358.00   2464.01    7716.00      0    1761
+avg3qty             0.00    0.00   125.00    906.00    3909.00      0    1845
+avg3rev             1.00   10.00    48.00    238.00    1593.00      0       0
+avg6mou             0.00    2.00   363.00   2301.00    7217.00      0     718
+avg6qty             0.00    1.00   127.00    865.00    3256.00      0     781
+avg6rev            -2.00   10.00    50.00    213.40     866.00      3       0
+hnd_price           9.99    9.99    99.99    199.99     499.99      0       0
+phones              1.00    1.00     1.00      7.00      28.00      0       0
+models              1.00    1.00     1.00      5.00      16.00      0       0
+truck               0.00    0.00     0.00      1.00       1.00      0   79713
+rv                  0.00    0.00     0.00      1.00       1.00      0   90153
+lor                 0.00    0.00     5.00     15.00      15.00      0    2193
+adults              1.00    1.00     2.00      6.00       6.00      0       0
+income              1.00    1.00     6.00      9.00       9.00      0       0
+numbcars            1.00    1.00     1.00      3.00       3.00      0       0
+forgntvl            0.00    0.00     0.00      1.00       1.00      0   92571
+eqpdays            -5.00    8.00   342.00   1165.00    1823.00    133      33
+
+categorical: values + churn rate
+
+[new_cell] nunique=3 missing=0.000
+           size   mean
+new_cell              
+U         66914  0.497
+Y         19301  0.490
+N         13785  0.497
+
+[crclscod] nunique=54 missing=0.000
+           size   mean
+crclscod              
+AA        36509  0.506
+A         16996  0.517
+BA        12667  0.521
+CA         8334  0.469
+EA         6419  0.410
+B          4110  0.524
+DA         3669  0.449
+ZA         3493  0.503
+C          1456  0.479
+A2          861  0.616
+
+[asl_flag] nunique=2 missing=0.000
+           size   mean
+asl_flag              
+N         86064  0.510
+Y         13936  0.409
+
+[prizm_social_one] nunique=5 missing=0.074
+                   size   mean
+prizm_social_one              
+S                 32097  0.491
+U                 23613  0.485
+C                 17018  0.491
+T                 14989  0.508
+NaN                7388  0.516
+R                  4895  0.527
+
+[area] nunique=19 missing=0.000
+                            size   mean
+area                                   
+NEW YORK CITY AREA         11098  0.500
+LOS ANGELES AREA            6636  0.498
+DC/MARYLAND/VIRGINIA AREA   6567  0.460
+MIDWEST AREA                6346  0.459
+SOUTHWEST AREA              6187  0.510
+ATLANTIC SOUTH AREA         6132  0.490
+CALIFORNIA NORTH AREA       5913  0.521
+NEW ENGLAND AREA            5452  0.517
+DALLAS AREA                 5426  0.487
+CHICAGO AREA                5141  0.495
+
+[dualband] nunique=4 missing=0.000
+           size   mean
+dualband              
+Y         72265  0.487
+N         23196  0.537
+T          4316  0.422
+U           222  0.347
+NaN           1  0.000
+
+[refurb_new] nunique=2 missing=0.000
+             size   mean
+refurb_new              
+N           85593  0.489
+R           14406  0.534
+NaN             1  0.000
+
+[hnd_webcap] nunique=3 missing=0.102
+             size   mean
+hnd_webcap              
+WCMB        75733  0.471
+WC          13843  0.563
+NaN         10189  0.592
+UNKW          235  0.366
+
+[ownrent] nunique=2 missing=0.337
+          size   mean
+ownrent              
+O        64284  0.487
+NaN      33706  0.510
+R         2010  0.519
+
+[dwlltype] nunique=2 missing=0.319
+           size   mean
+dwlltype              
+S         48759  0.484
+NaN       31909  0.512
+M         19332  0.499
+
+[marital] nunique=5 missing=0.017
+          size   mean
+marital              
+U        37333  0.513
+M        31052  0.489
+S        17627  0.475
+B         7116  0.497
+A         5140  0.490
+NaN       1732  0.479
+
+[infobase] nunique=2 missing=0.221
+           size   mean
+infobase              
+M         77697  0.489
+NaN       22079  0.520
+N           224  0.330
+
+[HHstatin] nunique=6 missing=0.379
+           size   mean
+HHstatin              
+C         39124  0.486
+NaN       37923  0.510
+I         12352  0.481
+A          4666  0.499
+B          3246  0.480
+G          1766  0.503
+H           923  0.522
+
+[dwllsize] nunique=15 missing=0.383
+           size   mean
+dwllsize              
+A         47205  0.484
+NaN       38308  0.510
+B          5205  0.496
+C          1497  0.476
+J          1430  0.515
+O          1172  0.486
+N          1000  0.487
+D           747  0.509
+K           661  0.502
+E           543  0.460
+
+[ethnic] nunique=17 missing=0.017
+         size   mean
+ethnic              
+N       33389  0.488
+H       13623  0.508
+S       12747  0.491
+U       10945  0.500
+G        5914  0.496
+Z        4425  0.397
+O        4198  0.581
+I        3811  0.512
+J        2838  0.516
+F        2127  0.504
+
+[kid0_2] nunique=2 missi
