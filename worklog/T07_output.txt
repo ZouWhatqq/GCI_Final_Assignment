@@ -1,0 +1,47 @@
+mean |SHAP| top 20:
+ eqpdays              0.0803
+months               0.0664
+mou_trend3           0.0648
+mou_vs_life          0.0548
+crclscod             0.0365
+area                 0.0346
+hnd_price            0.0321
+lor                  0.0312
+totmrc_Mean          0.0270
+change_mou           0.0248
+mrc_share            0.0244
+eqp_age_ratio        0.0194
+contract_window      0.0190
+drop_vce_Mean        0.0186
+subs_active_ratio    0.0185
+avgqty               0.0182
+rev_trend3           0.0158
+prizm_social_one     0.0153
+drop_rate            0.0152
+complete_rate        0.0134
+
+share of explanation by driver group:
+ Other usage volume & demographics    0.239
+Usage trend (declining use)          0.183
+Handset (age/price/capability)       0.169
+Plan fit / billing                   0.134
+Contract stage (tenure)              0.085
+Credit / account                     0.085
+Network quality                      0.058
+Region                               0.035
+Customer care contact                0.013
+actionable share: 0.641
+
+main actionable reason among top-15% risk customers:
+ Usage trend (declining use)       0.568
+Contract stage (tenure)           0.211
+Handset (age/price/capability)    0.115
+Plan fit / billing                0.094
+Network quality                   0.011
+Customer care contact             0.000
+
+mean SHAP by eqpdays: {Interval(-1, 180, closed='right'): -0.208, Interval(180, 270, closed='right'): -0.256, Interval(270, 365, closed='right'): 0.058, Interval(365, 540, closed='right'): 0.118, Interval(540, 730, closed='right'): 0.131, Interval(730, 2000, closed='right'): 0.181}
+
+mean SHAP by months: {Interval(5, 9, closed='right'): -0.32, Interval(9, 10, closed='right'): -0.25, Interval(10, 11, closed='right'): 0.427, Interval(11, 12, closed='right'): 0.341, Interval(12, 13, closed='right'): 0.15, Interval(13, 18, closed='right'): 0.08, Interval(18, 24, closed='right'): 0.005, Interval(24, 61, closed='right'): -0.054}
+
+mean SHAP by mou_trend3: {Interval(0.0, 0.5, closed='right'): 0.308, Interval(0.5, 0.8, closed='right'): 0.517, Interval(0.8, 1.0, closed='right'): -0.063, Interval(1.0, 1.2, closed='right'): -0.107, Interval(1.2, 2.0, closed='right'): -0.03, Interval(2.0, 1000000000.0, closed='right'): 0.009}

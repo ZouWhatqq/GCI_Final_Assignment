@@ -1,0 +1,2 @@
+AutoGluon infers your prediction problem is: 'binary' (because only two unique label-values observed).
+	If 'binary' is not the correct problem_type, please manually specify the problem_type parameter during Predictor init (You may specify problem_type as one of: ['binary', 'multiclass', 'regression', 'quantile'])

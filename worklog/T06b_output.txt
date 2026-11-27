@@ -1,0 +1,9 @@
+                                             offer               targeting  cost  save  contacted  saved      gain   spend        net
+                P1 Renewal offer (contract 10-13m)     rule: whole segment    40   0.0      24026 1251.0  735995.0  961040  -225045.0
+                P1 Renewal offer (contract 10-13m) model: positive-EV only    40   0.0       5618  450.0  395737.0  224720   171017.0
+  P2 Handset upgrade (eqp>18m or <=$40 or non-web)     rule: whole segment    60   0.0      36782 2213.0 1101204.0 2206920 -1105716.0
+  P2 Handset upgrade (eqp>18m or <=$40 or non-web) model: positive-EV only    60   0.0       3708  401.0  351233.0  222480   128753.0
+P3 Silent-churner call (0 care calls & usage -20%)     rule: whole segment     8   0.0       5305  235.0  103463.0   42440    61023.0
+P3 Silent-churner call (0 care calls & usage -20%) model: positive-EV only     8   0.0       3651  188.0   96108.0   29208    66900.0
+         P4 Plan right-size (overage >30% of bill)     rule: whole segment    15   0.0      21722  707.0  671193.0  325830   345363.0
+         P4 Plan right-size (overage >30% of bill) model: positive-EV only    15   0.0      15472  587.0  614527.0  232080   382447.0
