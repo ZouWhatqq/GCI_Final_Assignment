@@ -1,0 +1,5 @@
+baseline 0.7064
+drop ['area']: 0.7049 (-0.0015)
+drop ['prizm_social_one', 'lor']: 0.7049 (-0.0015)
+drop ['drop_vce_Mean', 'drop_rate', 'complete_rate']: 0.7060 (-0.0003)
+drop ['rev_Mean', 'mou_Mean', 'totrev', 'eqp_over_1y']: 0.7065 (+0.0001)
