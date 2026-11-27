@@ -1,0 +1,12 @@
+# data never committed (lives in E:\GCI\Competition\input)
+*.csv
+!docs/*.csv
+*.zip
+output/predictions/*.npy
+output/submitted/*.csv
+AutogluonModels/
+catboost_info/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.claude/settings.local.json
