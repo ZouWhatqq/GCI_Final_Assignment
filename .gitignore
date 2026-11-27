@@ -11,3 +11,5 @@ __pycache__/
 .ipynb_checkpoints/
 .claude/settings.local.json
 data/
+output/autogluon_T08/
+output/predictions/*.csv
