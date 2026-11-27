@@ -1,0 +1,58 @@
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+{'variant': 'all features (112)', 'auc': 0.7063823940896047, 'fold_std': 0.0025466342131487386, 'top10_churn': np.float64(0.8134)}
+{'variant': 'top-10 by importance (in-fold)', 'auc': 0.6845799514224802, 'fold_std': 0.0034970342879764213, 'top10_churn': np.float64(0.7996)}
+{'variant': 'top-20 by importance (in-fold)', 'auc': 0.6994232056581864, 'fold_std': 0.0025542320001582584, 'top10_churn': np.float64(0.8089)}
+{'variant': 'top-30 by importance (in-fold)', 'auc': 0.7026017023683957, 'fold_std': 0.0023664392301441907, 'top10_churn': np.float64(0.8145)}
+{'variant': 'top-50 by importance (in-fold)', 'auc': 0.7036960527462173, 'fold_std': 0.002372502664158666, 'top10_churn': np.float64(0.8147)}
+{'variant': 'top-20 by importance from ALL data (leaky)', 'auc': 0.6995139326203559, 'fold_std': 0.0024661483288482733, 'top10_churn': np.float64(0.8133)}
+{'variant': 'corr-pruned: 1 per cluster (53 num + 20 cat)', 'auc': 0.7039846504925156, 'fold_std': 0.0027329173162087324, 'top10_churn': np.float64(0.8092)}
+{'variant': 'drop EDA-threshold flags (contract_window, eqp_over_1y)', 'auc': 0.7065256802850434, 'fold_std': 0.0023075877467854246, 'top10_churn': np.float64(0.8148)}
+
+                                                 variant    auc  fold_std  top10_churn  diff_vs_all
+                                     all features (112) 0.7064    0.0025       0.8134       0.0000
+                         top-10 by importance (in-fold) 0.6846    0.0035       0.7996      -0.0218
+                         top-20 by importance (in-fold) 0.6994    0.0026       0.8089      -0.0070
+                         top-30 by importance (in-fold) 0.7026    0.0024       0.8145      -0.0038
+                         top-50 by importance (in-fold) 0.7037    0.0024       0.8147      -0.0027
+             top-20 by importance from ALL data (leaky) 0.6995    0.0025       0.8133      -0.0069
+           corr-pruned: 1 per cluster (53 num + 20 cat) 0.7040    0.0027       0.8092      -0.0024
+drop EDA-threshold flags (contract_window, eqp_over_1y) 0.7065    0.0023       0.8148       0.0001

@@ -10,7 +10,11 @@
 | T06 | ทางเลือกข้อเสนอ (คันโยก) | ✅ | **ลูกค้าเงียบ + usage ลด churn 72%** · เครือข่ายไม่ใช่ driver · ข้อเสนอแพงต้องใช้โมเดลเลือกคน · 3 ทิศทาง A/B/C ให้เลือก |
 | T07 | อธิบายโมเดล (SHAP) | ✅ | 64% ของความเสี่ยงมาจากปัจจัยที่แก้ได้ · เหตุผลหลักของกลุ่มเสี่ยง: usage ลด 57%, หมดสัญญา 21%, เครื่อง 12% |
 | T08 | AutoGluon (ผู้ใช้ขอ) | ✅ | AUC 0.708 vs LightGBM 0.706 (+0.0017 = noise) · เวลา 36 นาที vs 1 นาที · กำไร $413k vs $434k → ใช้ LightGBM เป็นหลัก, AutoGluon เป็นหลักฐานเปรียบเทียบ |
-| T09 | slides (artifact) + notebook `Zou_What.ipynb` + references | ⏳ รอเลือกทิศทาง | |
+| T09 | แก้ leakage LogReg (clip ใน fold) + drill-up | ✅ | AUC เท่าเดิม (±0.00001) · ไล่หา global statistics อื่น 7 จุด → ส่งต่อ T12 |
+| T10 | Correlation (ตัวเลข) | ✅ | 67 คู่ |ρ|>0.9 → ลด 92→53 ได้ · corr กับ churn สูงสุด 0.145 · **corr ≠ importance** (months corr 0.02 แต่ SHAP #2: ไม่เป็นเส้นตรง) · overage_share/rev_trend3 ซ้ำตัวแม่ |
+| T11 | Outlier ablation | ✅ | LightGBM: winsorize/ตัด p99.9 ไม่เปลี่ยน · ตัดด้วย 3×IQR ลบลูกค้า 37% → AUC −0.009 · LogReg clip +0.002 |
+| T12 | Feature selection ablation | ✅ | ตัด feature ไม่เคยดีขึ้น (top-30 −0.004, top-10 −0.022, ตัดซ้ำ −0.002) · leaky selection ไม่มีผล · flag จาก EDA ไม่จำเป็นกับต้นไม้ |
+| T13 | slides (artifact) + notebook `Zou_What.ipynb` + references | ⏳ รอเลือกทิศทาง | |
 
 ## สรุปข้าม task (Lead)
 - เส้นเรื่องเชื่อมกันครบ: EDA เจอ "หน้าผาหมดสัญญา + เครื่องเก่า" (T02) → โมเดลยืนยันว่าเป็น driver อันดับต้น (T03) → ข้อเสนอเน้นจังหวะต่อสัญญา/เปลี่ยนเครื่อง (T04)

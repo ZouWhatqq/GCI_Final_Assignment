@@ -1,0 +1,2 @@
+LogReg raw  leaky(T03) AUC 0.6334 (std 0.0018) | fixed AUC 0.6334 (std 0.0018) | diff +0.00001 | max |p diff| 0.0200
+LogReg +FE  leaky(T03) AUC 0.6572 (std 0.0033) | fixed AUC 0.6571 (std 0.0033) | diff -0.00001 | max |p diff| 0.0209

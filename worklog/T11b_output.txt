@@ -1,0 +1,3 @@
+LogReg +FE no clip        AUC 0.6550
+LogReg +FE clip 1/99      AUC 0.6571
+LogReg +FE clip 0.1/99.9  AUC 0.6557

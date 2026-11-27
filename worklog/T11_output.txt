@@ -1,0 +1,40 @@
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+rows with any KEY > p99.9: 997 (1.00%) churn 0.466 vs rest 0.496
+rows with any KEY outside 3*IQR: 36571 (36.57%) churn 0.499 vs rest 0.494
+3*IQR flags per column: {'change_rev': 16292, 'roam_Mean': 15626, 'custcare_Mean': 7455, 'ovrrev_Mean': 6034, 'change_mou': 5179, 'drop_blk_Mean': 3056, 'rev_Mean': 2046, 'totrev': 1993}
+{'variant': 'baseline (no treatment)', 'auc': 0.7063823940896047, 'fold_std': 0.0025466342131487386, 'top10_churn': np.float64(0.8134), 'auc_on_outliers': 0.7171477079796265, 'auc_on_normal': 0.7062266959433483}
+{'variant': 'winsorize 1%/99% in-fold', 'auc': 0.7059706636944023, 'fold_std': 0.002076197121415837, 'top10_churn': np.float64(0.8164), 'auc_on_outliers': 0.7050448702401164, 'auc_on_normal': 0.7059425823650486}
+{'variant': 'winsorize 0.1%/99.9% in-fold', 'auc': 0.7063602691917932, 'fold_std': 0.0022913091884214183, 'top10_churn': np.float64(0.8147), 'auc_on_outliers': 0.7157692618643383, 'auc_on_normal': 0.7062358746552201}
+{'variant': 'drop train rows > p99.9', 'auc': 0.7063571241504502, 'fold_std': 0.0029008622419438787, 'top10_churn': np.float64(0.8145), 'auc_on_outliers': 0.7100776133883095, 'auc_on_normal': 0.7062888450871381}
+{'variant': 'drop train rows outside 3*IQR', 'auc': 0.697030853674837, 'fold_std': 0.003651781697278559, 'top10_churn': np.float64(0.7946), 'auc_on_outliers': 0.6732435928531004, 'auc_on_normal': 0.6972231497274064}
+
+                       variant    auc  fold_std  top10_churn  auc_on_outliers  auc_on_normal  diff_vs_base
+      baseline (no treatment) 0.7064    0.0025       0.8134           0.7171         0.7062        0.0000
+     winsorize 1%/99% in-fold 0.7060    0.0021       0.8164           0.7050         0.7059       -0.0004
+ winsorize 0.1%/99.9% in-fold 0.7064    0.0023       0.8147           0.7158         0.7062       -0.0000
+      drop train rows > p99.9 0.7064    0.0029       0.8145           0.7101         0.7063       -0.0000
+drop train rows outside 3*IQR 0.6970    0.0037       0.7946           0.6732         0.6972       -0.0094
