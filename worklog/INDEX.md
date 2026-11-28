@@ -15,7 +15,7 @@
 | T11 | Outlier ablation | ✅ | LightGBM: winsorize/ตัด p99.9 ไม่เปลี่ยน · ตัดด้วย 3×IQR ลบลูกค้า 37% → AUC −0.009 · LogReg clip +0.002 |
 | T12 | Feature selection ablation | ✅ | ตัด feature ไม่เคยดีขึ้น (top-30 −0.004, top-10 −0.022, ตัดซ้ำ −0.002) · leaky selection ไม่มีผล · flag จาก EDA ไม่จำเป็นกับต้นไม้ |
 | T13 | slides (artifact, 15 หน้า) | ✅ | https://claude.ai/artifact/TD16wcViF6QqX335TJDtjD · ทิศทาง: A (Contract-Renewal) + เลือกข้อเสนอตามเหตุผลรายคน + insight ลูกค้าเงียบ · ไฟล์ใน deliverables/deck |
-| T14 | notebook `Zou_What.ipynb` + references.md | ⏳ | |
+| T14 | notebook `Zou_What.ipynb` + references.md | ✅ | รันจบ 632 วิ ไม่มี error · ตัวเลขทุกตัวตรงสไลด์ (แก้สไลด์ 4 จุดที่ปัดเศษต่าง: handset 37%/56%, area corr −0.14, 4.6×, 2.8×) · สร้างจาก scripts/build_notebook.py |
 
 ## สรุปข้าม task (Lead)
 - เส้นเรื่องเชื่อมกันครบ: EDA เจอ "หน้าผาหมดสัญญา + เครื่องเก่า" (T02) → โมเดลยืนยันว่าเป็น driver อันดับต้น (T03) → ข้อเสนอเน้นจังหวะต่อสัญญา/เปลี่ยนเครื่อง (T04)
