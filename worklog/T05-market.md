@@ -48,3 +48,16 @@
 **ฐาน churn จริง 1.5%/เดือน** ไม่ได้มาจาก "นักวิเคราะห์บอก 2%" แล้ว เหตุผลใหม่: สูงกว่าช่วง 0.9–1.3% ของรายใหญ่ เพราะ Company A เล็กกว่า (สมมติฐาน) และทดสอบ 1.12% / 2% ไว้ใน sensitivity แล้ว ตัวเลขกำไรทุกตัวไม่เปลี่ยน
 
 **ถอยดูภาพรวม (drill-up):** แหล่งที่อ้างตัวเลขผิดมาจากการเชื่อสรุปของ search โดยไม่เปิดหน้าจริง ต่อไปทุกแหล่งต้องเปิดอ่านหน้าจริงและจดวันที่ก่อนใส่สไลด์
+
+### รอบ 2: เปลี่ยนเป็นแหล่งต้นทาง (28 พ.ย.)
+ผู้ใช้เปิดได้แค่ RCR Wireless, Simon-Kucher, Verizon และไม่รู้จัก Recon Analytics / Light Reading → เปลี่ยนตัวเลข churn มาใช้**ประกาศผลประกอบการของบริษัทเอง**
+
+| ตัวเลข | แหล่ง (วันที่) | ประโยคที่ยืนยันแล้ว |
+|---|---|---|
+| AT&T postpaid phone churn 0.98% | AT&T 4Q25 (28 ม.ค. 2026) | "421,000 postpaid phone net adds with postpaid phone churn of 0.98%" |
+| T-Mobile postpaid phone churn 1.02% · prepaid 2.76% | T-Mobile Q4 2025 (11 ก.พ. 2026) | "Postpaid phone churn of 1.02% in Q4 2025 and 0.93% in 2025" · "Prepaid churn of 2.76% in Q4 2025" |
+| Verizon postpaid phone churn 0.91% · Consumer EBITDA margin 43.0% | Verizon 3Q25 (29 ต.ค. 2025) | "wireless retail postpaid phone churn was 0.91 percent" |
+
+- เว็บ AT&T / T-Mobile บล็อก bot (403) จึงตรวจผ่านสำเนา Wayback Machine (ก.ค. และ พ.ย. 2026) ผู้ใช้เปิดในเบราว์เซอร์ได้ปกติ
+- ตัด Recon Analytics และ Light Reading ออก · ตัดประโยค "ARPU ใกล้ AT&T ($56.57)" เพราะหน้า AT&T 4Q25 ไม่มีตัวเลขนี้ และโมเดลเงินใช้ `rev_Mean` ของ Company A เองอยู่แล้ว
+- **เหตุผลใหม่ของฐาน 1.5%/เดือน:** อยู่ระหว่าง postpaid ≈1% กับ prepaid 2.76% (สมมติฐาน) · ตัวเลขกำไรไม่เปลี่ยน
