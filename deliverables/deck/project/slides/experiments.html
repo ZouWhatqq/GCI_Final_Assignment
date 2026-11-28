@@ -1,0 +1,20 @@
+<section id="experiments" class="alt">
+<p class="eyebrow">05 · Experiments &amp; model</p>
+<h2>LightGBM: best accuracy for the effort</h2>
+<table class="tbl" style="margin-top:8px">
+<tr><th style="width:30%">Model (5-fold cross-validation)</th><th style="width:15%">ROC-AUC</th><th style="width:15%">Training</th><th>Verdict</th></tr>
+<tr><td>No model (coin flip)</td><td>0.500</td><td>–</td><td>reference point</td></tr>
+<tr><td>Logistic Regression</td><td>0.657</td><td>seconds</td><td>misses rise-and-fall patterns</td></tr>
+<tr class="hl-row"><td>LightGBM (chosen)</td><td>0.706</td><td>≈1 min</td><td>fast, handles gaps, explainable</td></tr>
+<tr><td>AutoGluon (AutoML)</td><td>0.708</td><td>≈36 min</td><td>+0.002 is noise; same ranking</td></tr>
+</table>
+<p class="ctitle" style="margin-top:12px">Other tests: none beat the simple pipeline</p>
+<div class="row" style="gap:24px">
+<div class="card grow"><p class="big ink" style="font-size:56px">−0.009</p><p class="txt">Remove outliers (3×IQR): drops 37% of normal customers</p></div>
+<div class="card grow"><p class="big ink" style="font-size:56px">−0.004</p><p class="txt">Keep only the top 30 features</p></div>
+<div class="card grow"><p class="big ink" style="font-size:56px">±0.000</p><p class="txt">Cap extreme values at 1% / 99%</p></div>
+</div>
+<p class="foot">ROC-AUC = chance a leaver ranks above a stayer (0.5 = coin flip, 1 = perfect). Fold spread ±0.0025.</p>
+<p class="pg">10</p>
+<aside>We compared three models with 5-fold cross-validation and the ROC-AUC metric, which measures how well the model ranks leavers above stayers. LightGBM scores 0.706. AutoGluon, an automatic machine learning tool that tries dozens of models, scores 0.708, but the difference is within the normal variation between folds and it takes 36 minutes instead of 1. Both rank customers almost identically. We also tested removing outliers, selecting fewer features and capping extreme values: none improved the result, so we kept the simple pipeline. The data itself caps accuracy around 0.71, because it does not contain things like competitor promotions.</aside>
+</section>

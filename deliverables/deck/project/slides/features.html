@@ -1,0 +1,20 @@
+<section id="features">
+<p class="eyebrow">04 · Feature engineering</p>
+<h2>Turning raw columns into churn signals</h2>
+<table class="tbl" style="margin-top:8px">
+<tr><th style="width:24%">New feature</th><th style="width:40%">How it is built</th><th>Why (EDA link)</th></tr>
+<tr><td>contract_window</td><td>tenure is 10–13 months</td><td>contract-end jump (slide 5)</td></tr>
+<tr><td>eqp_age_ratio</td><td>handset age ÷ tenure</td><td>old handsets (slide 6)</td></tr>
+<tr><td>mou_trend3, mou_trend6</td><td>recent minutes ÷ earlier minutes</td><td>silent churners (slide 7)</td></tr>
+<tr><td>overage_share, mrc_share</td><td>overage ÷ bill, fixed charge ÷ bill</td><td>plan does not fit usage</td></tr>
+<tr><td>drop_rate, complete_rate</td><td>dropped ÷ attempted calls</td><td>test the network idea</td></tr>
+<tr><td>usage_missing</td><td>current usage all missing</td><td>data-quality flag</td></tr>
+</table>
+<div class="row" style="gap:32px;margin-top:8px">
+<div class="card grow"><p class="lbl">15 new features lift accuracy</p><p class="txt">ROC-AUC: LightGBM 0.699 → 0.706, Logistic Regression 0.633 → 0.657.</p></div>
+<div class="card grow"><p class="lbl">Simple correlation misleads</p><p class="txt">Tenure has a correlation of only 0.02 with churn, yet it is the #2 driver: risk rises, then falls.</p></div>
+</div>
+<p class="foot">Source: notebook sections FE and T10 (correlation vs mutual information vs SHAP).</p>
+<p class="pg">9</p>
+<aside>Each new feature comes straight from an EDA finding. contract_window marks the contract-end months, eqp_age_ratio captures old handsets relative to tenure, and the usage trend features catch customers who are going quiet. Billing ratios show when a plan does not fit the customer's usage. Together the 15 features raise accuracy for both models. We also learned that simple correlation is a poor guide here: tenure barely correlates with churn, because risk goes up at month 11 and then down again, yet it is the second most important driver.</aside>
+</section>

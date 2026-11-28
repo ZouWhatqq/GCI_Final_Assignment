@@ -1,0 +1,35 @@
+<section id="model-output" class="alt">
+<p class="eyebrow">05 · What the model tells us</p>
+<h2>The model separates leavers from stayers, and says why</h2>
+<div class="row" style="gap:64px;margin-top:12px">
+<div class="col grow" style="gap:8px">
+<p class="ctitle">Churn rate by model risk score (10 equal groups)</p>
+<div class="chart" style="height:370px">
+<div class="bcol"><p class="v">18%</p><div class="bar blue" style="height:71px"></div></div>
+<div class="bcol"><p class="v">30%</p><div class="bar" style="height:118px"></div></div>
+<div class="bcol"><p class="v">37%</p><div class="bar" style="height:146px"></div></div>
+<div class="bcol"><p class="v">43%</p><div class="bar" style="height:171px"></div></div>
+<div class="bcol"><p class="v">48%</p><div class="bar" style="height:190px"></div></div>
+<div class="bcol"><p class="v">53%</p><div class="bar" style="height:212px"></div></div>
+<div class="bcol"><p class="v">57%</p><div class="bar" style="height:229px"></div></div>
+<div class="bcol"><p class="v">62%</p><div class="bar" style="height:247px"></div></div>
+<div class="bcol"><p class="v">68%</p><div class="bar" style="height:273px"></div></div>
+<div class="bcol"><p class="v hot">81%</p><div class="bar hot" style="height:325px"></div></div>
+</div>
+<div class="axis"><p class="a">1</p><p class="a">2</p><p class="a">3</p><p class="a">4</p><p class="a">5</p><p class="a">6</p><p class="a">7</p><p class="a">8</p><p class="a">9</p><p class="a">10</p></div>
+<p class="cap">Risk group (1 = lowest, 10 = highest). Top group churns 4.5× more than the bottom group.</p>
+</div>
+<div class="col" style="width:680px;gap:16px">
+<p class="ctitle">Main reason, top 15% at-risk</p>
+<div class="hrow"><p class="hl">Usage falling</p><div class="hbar hot" style="width:285px"></div><p class="hv hot">57%</p></div>
+<div class="hrow"><p class="hl">Contract ending</p><div class="hbar" style="width:105px"></div><p class="hv">21%</p></div>
+<div class="hrow"><p class="hl">Old handset</p><div class="hbar" style="width:60px"></div><p class="hv">12%</p></div>
+<div class="hrow"><p class="hl">Plan does not fit</p><div class="hbar" style="width:45px"></div><p class="hv">9%</p></div>
+<div class="hrow"><p class="hl">Network</p><div class="hbar" style="width:5px"></div><p class="hv">1%</p></div>
+<div class="card" style="margin-top:12px"><p class="big" style="font-size:72px">64%</p><p class="txt">of the model’s explanation comes from things Company A can change: usage, handset, plan, contract, network and care.</p></div>
+</div>
+</div>
+<p class="foot">Source: LightGBM out-of-fold predictions (5-fold) and SHAP explanations, n = 100,000.</p>
+<p class="pg">11</p>
+<aside>To check the model works in business terms, we split customers into ten equal groups by risk score. The lowest-risk group churns at 18 percent and the highest at 81 percent: the model clearly separates leavers from stayers. Using SHAP, we also get the main reason for each customer. For the top 15 percent at risk, falling usage is the main reason for 57 percent, contract ending for 21 percent, an old handset for 12 percent and a poorly fitting plan for 9 percent. Network matters for only 1 percent. Overall, 64 percent of what drives churn is something the company can act on.</aside>
+</section>

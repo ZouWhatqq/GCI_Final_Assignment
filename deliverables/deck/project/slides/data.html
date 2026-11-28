@@ -1,0 +1,25 @@
+<section id="data" class="alt">
+<p class="eyebrow">02 · Data &amp; EDA</p>
+<h2>100,000 customers, 100 columns, one question: who will leave?</h2>
+<div class="row" style="margin-top:12px">
+<div class="col" style="width:960px">
+<table class="tbl">
+<tr><th style="width:24%">Data group</th><th>What it contains</th></tr>
+<tr><td>Usage</td><td>monthly minutes, calls, dropped calls, care calls</td></tr>
+<tr><td>Billing</td><td>revenue, fixed charge, overage charges</td></tr>
+<tr><td>Handset</td><td>age, price, web capable, refurbished</td></tr>
+<tr><td>Account</td><td>tenure in months, credit class, area</td></tr>
+<tr><td>Household</td><td>income, home owner, children, lifestyle</td></tr>
+<tr><td>Target</td><td>churn: left 31–60 days after the snapshot</td></tr>
+</table>
+</div>
+<div class="col grow">
+<div class="card"><p class="lbl">Two files, joined 1:1</p><p class="txt">Client.csv + Record.csv on Customer_ID. No duplicates, no lost rows.</p></div>
+<div class="card"><p class="lbl">A balanced sample</p><p class="txt">49.6% churned in the data vs ≈1.5% a month in reality. Every $ figure is corrected back to the real rate.</p></div>
+<div class="card"><p class="lbl">Cleaning</p><p class="txt">133 negative handset ages set to missing. Customer ID and ethnicity removed (no signal, fairness).</p></div>
+</div>
+</div>
+<p class="foot">Source: Company A dataset (Client.csv, Record.csv), n = 100,000.</p>
+<p class="pg">4</p>
+<aside>The data covers 100,000 customers with about 100 columns in five groups: usage, billing, handset, account and household. The target is whether the customer left 31 to 60 days after the snapshot. Important: the sample was built 50/50 leavers and stayers, while real churn is about 1.5 percent per month, so all money figures are corrected back to the real rate. We fixed impossible values such as negative handset ages, and removed the customer ID and ethnicity columns.</aside>
+</section>
